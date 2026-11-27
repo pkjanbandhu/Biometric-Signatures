@@ -1,2 +1,4 @@
 # Biometric-Signatures
 Code for testing iris and cryptography based digital signature generation
+
+These codes were written by me for implementation of Iris recognition based digital signatures using cryptography based RSA and DSA algorithms during my Master of Engineering by research program at NTU Singapore during 2000-2002. The steps and implementation speeds can be found in "Novel biometric digital signatures for internet-based applications" and "Modified private key generation for biometric signatures" papers published in 2001 which are available on ResearchGate. Alternately, you can refer to my Master's thesis - "Novel biometric digital signatures for electronic commerce applications" submitted to NTU Singapore in 2002 which is also available on my ResearchGate page. The code may have some assumptions here and there for simplicity. I do not claim accuracy of cryptography algorithms implementation. Please use them at your own discretion. 
